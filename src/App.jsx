@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react';
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
 import { Html } from "@react-three/drei";
@@ -926,6 +927,7 @@ export default function UltraPortfolio() {
         <ContactCanvasHost webgl={webgl} />
         <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#0b0b12] to-transparent" />
       </div>
+      <Analytics />
     </div>
   );
 }
